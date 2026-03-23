@@ -1,0 +1,5 @@
+{
+  "name": "FaceTrack Attendance",
+  "description": "A smart student attendance system leveraging face recognition technology for automated and secure check-ins.",
+  "requestFramePermissions": ["camera"]
+}
